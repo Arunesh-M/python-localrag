@@ -1,0 +1,12 @@
+# Ignore the virtual environment folder
+.venv/
+
+# Ignore Python bytecode files
+__pycache__/
+
+# Optionally ignore other Python-related cache files
+*.pyc
+*.pyo
+
+#ignore chroma
+chrome_langchain_db
